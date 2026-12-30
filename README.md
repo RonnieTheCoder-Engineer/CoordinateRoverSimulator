@@ -1,4 +1,4 @@
-This is a rover test for a future project that will be coming up near 2029-3031. Tell the x and y coordinates and then the rover will go to the coordinates.
+This is a rover test for a future project that will be coming up near 2029-2031. Tell the x and y coordinates and then the rover will go to the coordinates.
 
 How to Install Python with Numpy
 
